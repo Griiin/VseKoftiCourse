@@ -1,0 +1,30 @@
+.home_title {
+  font-size: 28px;
+  margin: 0 0 20px;
+}
+
+.home_message {
+  text-align: center;
+  padding: 40px 0;
+  color: #666;
+  font-size: 18px;
+}
+
+.home_message--error {
+  color: #c0392b;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 480px) {
+  .home_title {
+    font-size: 22px;
+  }
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}

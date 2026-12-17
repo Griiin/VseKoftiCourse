@@ -1,0 +1,28 @@
+.search-bar {
+  width: 100%;
+  padding: 10px 16px;
+  transition: .3s;
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  color: var(--text-main);
+  border-radius: 20px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-bar:focus {
+  border-color: var(--secondary-light);
+  box-shadow: 0 0 0 2px rgba(71, 167, 106, 0.2);
+}
+
+.search-bar::placeholder {
+  transition: .3s;
+  color: var(--text-muted);
+}
+.search-bar:focus::placeholder{
+  color: var(--secondary-light)
+}
+.header_search-wrapper{
+  width: 50%;
+}

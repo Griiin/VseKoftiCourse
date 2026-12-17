@@ -1,0 +1,31 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.layout_main {
+  flex: 1;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.layout_footer {
+  background: #1a1a1a;
+  color: #ccc;
+  text-align: center;
+  padding: 16px;
+  font-size: 14px;
+}
+
+.layout_footer p {
+  margin: 0;
+}
+@media (max-width: 600px)
+{
+  .layout{
+    padding-block: 40px;
+  }
+}
